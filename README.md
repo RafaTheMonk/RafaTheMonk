@@ -1,83 +1,66 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Rafael%20Brito&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%7C%20AI%20%7C%20Infrastructure&descAlignY=58&descSize=18" width="100%" />
+# Rafael Brito
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Engineer;AI+Integrations+%26+Agents;Infrastructure+%26+DevSecOps;2x+Hackathon+Winner+%F0%9F%8F%86" />
-</div>
+<img align="right" width="190" src="assets/mascote-tokyonight.svg" alt="Drawing of a monk in a blue robe surrounded by code symbols" />
 
-<br/>
+**I build software with AI agents, from the code to the server it runs on.**
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/RafaTheMonk/RafaTheMonk/main/assets/mascote-tokyonight.svg" alt="zen coding monk" />
+Software Engineering student at UCSAL, in Salvador, Brazil. Open to roles in software development, AI and infrastructure.
 
-> Software Engineering @ UCSAL · two-time hackathon winner building real-world, social-impact software with **Java, Spring Boot, Node.js, React, and AI**.
+[Portfolio](https://rafathemonk-portfolio.vercel.app/en) · [Resume](https://rafathemonk-portfolio.vercel.app/en/cv) · [LinkedIn](https://www.linkedin.com/in/rafael-brito-ba3021b4) · [Email](mailto:rafaelbritovaladares@gmail.com) · [Leia em português](README.pt-br.md)
 
-- 🏛️ **AI Software Engineering Intern @ TCU/NIA**, building production software with AI agents
-- 🖥️ **Infrastructure Analyst @ Cassi Turismo**, servers, networking, automation
-- 🎓 **Instructor @ SENAI**, teaching *Data & AI Fundamentals*
-- 🏆 **2x Hackathon Winner**, Justina AI (TJBA) · MASA (HSU2K25)
-- 📖 Reading *Clean Architecture* & *Web Application Security*
+## Now
 
-<br clear="both"/>
+- **TCU, Brazil's Federal Court of Accounts:** software engineering intern at the AI Unit, building with AI agents and MCP
+- **Cassi Turismo:** IT infrastructure analyst, running Linux and Windows servers, firewall and VPN for 100+ people
+- **SENAI Bahia:** instructor in back-end with Node.js, databases and AI
 
-## 🧰 Tech Stack
+## Selected work
 
-<div align="center">
-  <img width="520" src="https://raw.githubusercontent.com/RafaTheMonk/RafaTheMonk/main/assets/skills-tokyonight.svg" alt="skill bars" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rafathemonk-portfolio.vercel.app/en/projects/lens"><img src="assets/projects/lens.webp" alt="LENS dashboard with demo data" /></a>
+      <br /><b><a href="https://rafathemonk-portfolio.vercel.app/en/projects/lens">LENS</a></b>
+      <br />Management system for a student organization at UFBA, in production since October 2026. Role-based access with 2FA, Row Level Security and an audit trail the app cannot change.
+      <br /><sub>Next.js, TypeScript, Prisma, PostgreSQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://regua-queimadas.vercel.app"><img src="assets/projects/regua-de-fogo.webp" alt="Régua de Fogo home page" /></a>
+      <br /><b><a href="https://regua-queimadas.vercel.app">Régua de Fogo</a></b> (<a href="https://github.com/RafaTheMonk/calendario-queimadas">code</a>)
+      <br />Corrects the satellite switch in NASA's wildfire record for Bahia, with 7.2% monthly error on unseen years. NASA Space Apps 2026 finalist in Salvador.
+      <br /><sub>Python, NumPy, JavaScript, Leaflet</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rafathemonk-portfolio.vercel.app/en/projects/verificador-juridico-ia"><img src="assets/projects/verificador-juridico-ia.webp" alt="The checker recommending the removal of a made-up case number" /></a>
+      <br /><b><a href="https://rafathemonk-portfolio.vercel.app/en/projects/verificador-juridico-ia">Verificador Jurídico IA</a></b> (<a href="https://github.com/RafaTheMonk/verificador-juridico-ia">code</a>)
+      <br />Checks whether a case cited in a legal brief exists and supports the argument. Built to catch AI hallucinations, cheapest checks first.
+      <br /><sub>Node.js, CNJ Datajud, Gemini</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rafathemonk-portfolio.vercel.app/en/projects/justina-ai"><img src="assets/projects/justina-ai.webp" alt="Justina AI flow, from the WhatsApp message to the reply" /></a>
+      <br /><b><a href="https://rafathemonk-portfolio.vercel.app/en/projects/justina-ai">Justina AI</a></b> (<a href="https://github.com/RafaTheMonk/HackatonTJBA">code</a>)
+      <br />WhatsApp assistant that guides small claims before they turn into lawsuits. Top three at the Bahia State Court hackathon, 2025.
+      <br /><sub>n8n, Gemini, PostgreSQL, WAHA</sub>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,react,python,postgresql,mongodb,mysql,linux,docker,git&theme=dark" />
-</div>
+**Also won:** the UCSAL Hackathon Sprint 2025, with MASA, an AI project against child food insecurity.
 
-<br/>
+**Tools I made for my own machine and opened up:** [whatsapp-linux](https://github.com/RafaTheMonk/whatsapp-linux) (WhatsApp as a Linux app, no Electron), [transcritor](https://github.com/RafaTheMonk/transcritor) (offline audio and video transcription) and [leitor-md](https://github.com/RafaTheMonk/leitor-md) (local Markdown reader).
 
-## 💼 Experience
+## Writing
 
-**🏛️ AI Software Engineering Intern, TCU / NIA** · *2026 - Present*
-Building real software with Claude Code, AI agent orchestration, and MCP for the Intelligent Software Factory pilot. Documenting LLM-driven development for TCU's IT department.
+In Portuguese:
 
-**🎓 Instructor, SENAI** · *Present*
-Teaching *Fundamentos de Dados e Inteligência Artificial* (Data & AI Fundamentals).
+- [How AI models reach false conclusions from a wrong premise](https://rafathemonk-portfolio.vercel.app/articles/raciocinio-brilhante-premissa-errada)
+- [A math tutor with AI: can a cheaper model grade as well?](https://rafathemonk-portfolio.vercel.app/articles/tutor-de-matematica-com-ia)
+- [I audited 100 SonarQube findings and four were worth it](https://rafathemonk-portfolio.vercel.app/articles/ruidos-no-sonarqube)
 
-**🖥️ Infrastructure Analyst, Cassi Turismo** · *2023 - Present*
-Server, network, firewall, VPN, and proxy administration. Automation reducing resolution time ~25%; database reorganization growing the active base ~35%.
+## What I work with
 
-<br/>
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🏆 **Justina AI** | WhatsApp legal assistant for justice access, winner @ Hackathon+ TJBA, in institutional adoption | n8n · Gemini 2.5 Pro · PostgreSQL · WAHA |
-| 🏆 **MASA** | Smart food-access platform for low-income families, winner @ HSU2K25 | React · Node.js · AI |
-| 🎯 **FiadoPay** | Payment gateway, clean architecture, SOLID, design patterns, fraud validation | Java · Spring Boot · PostgreSQL |
-| 🔍 **Radar Editais** | Research-grant collector with scraping, OCR, and AI | Python · OCR · REST API |
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=RafaTheMonk&theme=tokyonight&hide_border=true" />
-</div>
-
-
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RafaTheMonk&theme=tokyo-night&hide_border=true&area=true" />
-</div>
-
-<br/>
-
-## 📫 Connect
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelbritovaladares@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-brito-ba3021b4)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://rafathemonk-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RafaTheMonk)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=120&section=footer" width="100%" />
+- **AI:** agents, MCP, context engineering, model evaluation
+- **Back end and web:** Java, Spring Boot, Node.js, TypeScript, Next.js, Python, PostgreSQL
+- **Infrastructure:** Linux, Windows Server, Docker, networking, firewall, VPN
